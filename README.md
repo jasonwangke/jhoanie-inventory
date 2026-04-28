@@ -1,0 +1,2 @@
+VITE_SUPABASE_URL=https://vynurrytyotckjoaapfm.supabase.co
+VITE_SUPABASE_ANON_KEY=ISI_ANON_PUBLIC_KEY_ANDA_DI_SINI
